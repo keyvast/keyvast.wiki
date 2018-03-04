@@ -1,1 +1,1 @@
-Welcome to the keyvast wiki!
+[Introduction](https://github.com/keyvast/keyvast/wiki/Introduction)
