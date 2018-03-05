@@ -15,3 +15,5 @@
 [Expressions](https://github.com/keyvast/keyvast/wiki/Expressions)
 
 [Statements](https://github.com/keyvast/keyvast/wiki/Statements)
+
+[Tools](https://github.com/keyvast/keyvast/wiki/Tools)
