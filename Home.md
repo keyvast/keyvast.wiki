@@ -11,3 +11,6 @@
 [Procedures](https://github.com/keyvast/keyvast/wiki/Procedures)
 
 [Built-in functions](https://github.com/keyvast/keyvast/wiki/Built-in-functions)
+
+[Expressions](https://github.com/keyvast/keyvast/wiki/Expressions)
+
