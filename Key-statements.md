@@ -4,6 +4,7 @@ The following key statements and expressions are provided:
 
             INSERT <value ref> <value>
             UPDATE <value ref> <value>
+            APPEND <value ref> <value>
             SELECT <value ref>
             DELETE <value ref>
             EXISTS <value ref>
